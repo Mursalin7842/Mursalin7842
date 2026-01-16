@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Mage%20Light%20Skin%20Tone.png" alt="Man Mage Light Skin Tone" width="50" height="55" />
 </div>
   <!-- DYNAMIC TYPING SVG -->
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Hey+there%2C+I'm+Mursalin+👋;Software+Developer;Mobile+%7C+Web+%7C+Desktop;AI+%26+IoT+Enthusiast;Lifelong+Learner" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Hey+there%2C+I'm+Mursaline+👋;Software+Developer;Mobile+%7C+Web+%7C+Desktop;AI+%26+IoT+Enthusiast;Lifelong+Learner" alt="Typing SVG" /></a>
 
   <h3 align="center">A self-driven software developer passionate about building smart, impactful technology. My mission is to contribute to the tech world by creating tools that matter.</h3>
 </div>
