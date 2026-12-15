@@ -37,9 +37,12 @@
     <!-- Project 1 -->
     <td width="50%" style="border: 1px solid #30363d; border-radius: 8px; background-color: #161b22;">
       <div align="center">
-        <h3><a href="#" style="color: #58a6ff; text-decoration: none;">GO Buddy</a></h3>
-        <p>An AI-powered productivity and project management application to streamline workflows.</p>
+        <h3><a href="https://github.com/Mursalin7842/Kaironex.git" style="color: #58a6ff; text-decoration: none;">Kaironex</a></h3>
+        <h5>Placed 63rd out of 35,000 participants at Google's Gemini 3 Hackathon</h5>
+        <p>The Marathon Agent that never sleeps.
+An autonomous executive-function layer that plans, reasons, self-corrects, and operates across hours and days — not just single prompts — to close the Prompt Gap: the moment students most need help but lack the clarity or capacity to ask for it.</p>
         <p>
+          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
           <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
           <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
           <img src="https://img.shields.io/badge/MVVM-000000?style=flat-square&logo=android&logoColor=white" alt="MVVM"/>
@@ -51,13 +54,15 @@
     <!-- Project 2 -->
     <td width="50%" style="border: 1px solid #30363d; border-radius: 8px; background-color: #161b22;">
       <div align="center">
-        <h3><a href="#" style="color: #58a6ff; text-decoration: none;">NexiCoin</a></h3>
-        <p>A real-time cryptocurrency analysis tool providing market insights and investment profiling.</p>
+        <h3><a href="https://github.com/Mursalin7842/Final-Year-Thesis-Project-Daffodil-International-University-2026" style="color: #58a6ff; text-decoration: none;">XAI-Driven Bi-LSTM Framework for IoT Security</a></h3>
+        <h5>B.Sc. thesis</h5>
+        <p>I built an explainable intrusion-detection framework for IoT traffic. I cut 69 features down to 15, raised Bi-LSTM accuracy from 89.44% to 92.80%, and used adversarial training to lift accuracy under a white-box attack from 8.21% to 75.36%. I used SHAP to explain the model's decisions. Spotting malicious behavior in noisy data </p>
         <p>
           <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-          <img src="https://img.shields.io/badge/REST_APIs-000000?style=flat-square&logo=icloud&logoColor=white" alt="REST APIs"/>
-          <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
-          <img src="https://img.shields.io/badge/MVVM-000000?style=flat-square&logo=android&logoColor=white" alt="MVVM"/>
+          <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+          <img src="https://img.shields.io/badge/Attention--BiLSTM-1A73E8?style=flat-square&logo=keras&logoColor=white" alt="Attention-BiLSTM"/>
+          <img src="https://img.shields.io/badge/SHAP_(Explainable_AI)-8A2BE2?style=flat-square&logo=scikitlearn&logoColor=white" alt="SHAP (Explainable AI)"/>
+          <img src="https://img.shields.io/badge/PGD--10_Adversarial_Training-D93025?style=flat-square&logo=securityscorecard&logoColor=white" alt="PGD-10 Adversarial Training"/>
         </p>
       </div>
     </td>
@@ -66,15 +71,8 @@
     <!-- Project 3 -->
     <td colspan="2" style="border: 1px solid #30363d; border-radius: 8px; background-color: #161b22;">
       <div align="center">
-        <h3><a href="#" style="color: #58a6ff; text-decoration: none;">Smart Farming System</a></h3>
-        <p>A comprehensive IoT & AI platform to manage and automate diverse agricultural operations, including agro, poultry, and cattle farms, featuring an AI suggestion system for fish farm optimization.</p>
-        <p>
-          <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
-          <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
-          <img src="https://img.shields.io/badge/MVVM-000000?style=flat-square&logo=android&logoColor=white" alt="MVVM"/>
-          <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
-          <img src="https://img.shields.io/badge/IoT-557891?style=flat-square&logo=google-cloud&logoColor=white" alt="IoT"/>
-        </p>
+        <h3><a href="https://mursaline.engineer/" style="color: #58a6ff; text-decoration: none;">My Website</a></h3>
+        <p>Explore My Portfolio</p>
       </div>
     </td>
   </tr>
@@ -140,6 +138,7 @@
       <div align="center">
         <h3>Cloud & DevOps</h3>
         <p>
+          <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"/>
           <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS"/>
           <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white" alt="GCP"/>
           <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
